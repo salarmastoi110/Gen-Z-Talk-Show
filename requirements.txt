@@ -1,0 +1,26 @@
+genz_voice_assistant/
+│
+├── gui.py                     # GUI (Tkinter + image + start button)
+├── assistant.py               # Main controller (loops + flow)
+├── speak.py                   # Text-to-speech (Roman Urdu replies)
+├── listen.py                  # Speech-to-text (mic input)
+├── commands.py                # All voice commands logic
+├── mood.py                    # Text/voice sentiment analysis
+├── screen_analysis.py         # Active screen/app detection
+├── random_talk.py             # Gen-Z random talks / motivation
+│
+├── face_emotion/              # Face emotion detection module
+│   ├── detect_emotion.py      # Webcam emotion detection
+│   ├── emotion_model.h5       # Trained CNN emotion model
+│   └── haarcascade_frontalface_default.xml
+│
+├── assets/                    # GUI assets
+│   ├── genz.png               # Assistant image / avatar
+│   └── icon.ico               # (optional) app icon
+│
+├── data/                      # (Optional future use)
+│   └── logs.txt               # User interaction logs
+│
+├── requirements.txt           # All Python dependencies
+├── README.md                  # Project documentation
+└── build_exe.bat              # PyInstaller build command
